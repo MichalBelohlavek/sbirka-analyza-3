@@ -23,8 +23,7 @@ Našli jste nějakou? Napište prosím do záložky Issues, ideálně s číslem
 
 ## Autoři
 
-Michal Bělohlávek, Jozef Hrdý, Petr Mikovec a Tomáš Zahorák, červenec 2023. Při revizi v roce 2026 pomáhal
-s hledáním chyb nástroj AI (Claude).
+Michal Bělohlávek, Jozef Hrdý, Petr Mikovec a Tomáš Zahorák, červenec 2023.
 
 Text nemá otevřenou licenci, práva zůstávají autorům. Pokud byste ho chtěli použít jinak než ke studiu,
 ozvěte se.
