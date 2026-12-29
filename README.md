@@ -16,17 +16,10 @@ a celý postup, ne jen výsledek.
 
 ## Než začnete počítat
 
-Sbírka není oficiální studijní materiál a neprošla odbornou kontrolou. V září 2026 jsem ji znovu prošel
-a opravil řadu chyb. O těchto čtyřech vím a v textu zatím zůstávají:
+Sbírka není oficiální studijní materiál a neprošla odbornou kontrolou. V září a prosinci 2026 jsem ji znovu
+prošel a opravil řadu chyb. Úplně bez chyb ale nejspíš není.
 
-| příklad | co je špatně |
-|---|---|
-| 2.7.2 | Uvedený fundamentální systém rovnici neřeší. Funkce ln x ji splňuje, (ln x)² ne. |
-| 2.7.3 | Rovnici nesplňuje ani tg x, ani cotg x. |
-| 2.9.5 | Charakteristický polynom neodpovídá zadané rovnici. Pro ni vychází λ³ − 6λ² − λ + 1. |
-| 4.1.4 | Pro k = 1 vychází limita 11/7, ne 9/14. Hledané k je přibližně 8,6. |
-
-Našli jste další? Napište prosím do záložky Issues, ideálně s číslem příkladu.
+Našli jste nějakou? Napište prosím do záložky Issues, ideálně s číslem příkladu.
 
 ## Autoři
 
@@ -49,4 +42,4 @@ Potřebujete běžnou instalaci TeX Live s češtinou a balíčkem `annotate-equ
 A collection of solved problems for a third-semester course in mathematical analysis, written in Czech by
 four students in 2023. It covers sequences and series of functions, ordinary differential equations, metric
 and Hilbert spaces, and functions of several variables. It is unofficial and has not been reviewed by an
-expert. The table above lists four problems with known errors.
+expert. It may still contain errors.

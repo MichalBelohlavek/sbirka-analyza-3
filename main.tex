@@ -588,13 +588,13 @@ $$\limn \int_{0}^{3} \frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x.$$
 \begin{itemize}
     \item P\v r\'iklad budeme \v re\v sit za pomoci v\v ety o z\'am\v en\v e limity a integr\'alu
 
-    \item funkce $\frac{1+9nx+-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2}$ je ur\v cit\v e spojit\'a na uzav\v ren\'em intervalu $\la 0,3\ra$ pro $\forall n \in \N$
+    \item funkce $\frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2}$ je ur\v cit\v e spojit\'a na uzav\v ren\'em intervalu $\la 0,3\ra$ pro $\forall n \in \N$
 
     \item stejnom\v ernou konvergenci ov\v e\v r\'ime op\v et tak, \v ze najdeme limitn\'i funkci na intervalu $\la 0,3\ra$ a pomoc\'i suprem\'aln\'iho krit\'eria najdeme $\sigma_n$ a ur\v c\'ime jeho limitu
-    $$f(x) = \limn f_n(x) = \limn \frac{1+9nx+-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} = \limn \frac{9x-8nx^2+12n^2x^3}{2-2nx+3n^2x^2} = \limn \frac{-8x^2+24nx^3}{-2x+6nx^2} = \frac{24x^3}{6x^2} = 4x$$
+    $$f(x) = \limn f_n(x) = \limn \frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} = \limn \frac{9x-8nx^2+12n^2x^3}{2-2nx+3n^2x^2} = \limn \frac{-8x^2+24nx^3}{-2x+6nx^2} = \frac{24x^3}{6x^2} = 4x$$
 
     \item p\v ri v\'ypo\v ctu limity jsme pou\v zili l'Hospitala, p\v ri\v cem\v z samoz\v rejm\v e $x \in \la 0,3\ra$
-    $$\sigma_n = \sup_{x\in \la 0,3\ra} \left|f_n(x)-f(x)\right| = \sup_{x\in \la 0,3\ra} \left|\frac{1+9nx+-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} - 4x\right| = \sup_{x\in \la 0,3\ra} \left|\frac{1+nx}{2n-n^2x+n^3x^2}\right|$$
+    $$\sigma_n = \sup_{x\in \la 0,3\ra} \left|f_n(x)-f(x)\right| = \sup_{x\in \la 0,3\ra} \left|\frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} - 4x\right| = \sup_{x\in \la 0,3\ra} \left|\frac{1+nx}{2n-n^2x+n^3x^2}\right|$$
     $$\left(\frac{1+nx}{2n-n^2x+n^3x^2}\right)' = \frac{n\left(2n-n^2x+n^3x^2\right)-\left(1+nx\right)\left(-n^2+2n^3x\right)}{\left(2n-n^2x+n^3x^2\right)^2} = \frac{3n^2-2n^3x-n^4x^2}{\left(2n-n^2x+n^3x^2\right)^2} = \frac{n^2\left(3-2nx-n^2x^2\right)}{\left(2n-n^2x+n^3x^2\right)^2} \overset{!}{=} 0$$ \\
     $$n^2x^2+2nx-3 \overset{!}{=} 0$$
     \item najdeme ko\v reny t\'eto kvadratick\'e rovnice a po jejich dosazen\'i do v\'yrazu $\left|\frac{1+nx}{2n-n^2x+n^3x^2}\right|$ porovn\'ame jeho hodnoty a najdeme hledan\'e supremum
@@ -609,30 +609,30 @@ $$\limn \int_{0}^{3} \frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x.$$
     \item potvrd\'ime, \v ze bod $x_1 = \frac{1}{n}$ je skute\v cn\v e maximem, a tedy $\sigma_n = \frac{1}{n}$
     $$\limn \sigma_n = \limn \frac{1}{n} = 0$$
     \item posloupnost funkc\'i $\left(\frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2}\right)_{n=1}^\infty$ stejnom\v ern\v e konverguje na intervalu $\la 0,3\ra$ k funkci $f(x) = 4x$ a m\r u\v zeme tak zam\v enit limitu a integr\'al
-    $$\limn \int_{0}^{3} \frac{1+9nx+-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x = \int_{0}^{3} \limn \frac{1+9nx+-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x = \int_{0}^{3} 4x \text{d}x = \left[2x^2\right]^3_0 = 18$$
+    $$\limn \int_{0}^{3} \frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x = \int_{0}^{3} \limn \frac{1+9nx-4n^2x^2+4n^3x^3}{2n-n^2x+n^3x^2} \text{d}x = \int_{0}^{3} 4x \text{d}x = \left[2x^2\right]^3_0 = 18$$
 \end{itemize}
 
 \section{Weierstrassovo krit\'erium}
 \subsection{P\v r\'iklad}
 Rozhodn\v ete, zda  \v rada
-$$\sum_{n=1}^\infty\frac{x}{n\tg(nx)}$$
+$$\sum_{n=1}^\infty\frac{x}{n^3\tg\left(\frac{x}{n}\right)}$$
 konverguje stejnom\v ern\v e na $\left(0; \frac{\pi}{3}\right)$. \\
 \\
 \Solution
 \begin{itemize}
-\item ozna\v cme si $f_n (x) \coloneqq \frac{x}{n\tg(nx)}$
+\item ozna\v cme si $f_n (x) \coloneqq \frac{x}{n^3\tg\left(\frac{x}{n}\right)}$
 \item k vy\v re\v sen\'i tohoto p\v r\'ikladu n\'am pom\r{u}\v ze znalost t\'eto nerovnosti
 \begin{equation*}
     \forall x\in \left( 0;\frac{\pi}{2}\right) : x < \tg(x)
 \end{equation*}
-\item cht\v eli bychom se zbavit funkce $\tg(nx)$ ve jmenovateli a z\'arove\v n odhadnout funk\v cn\'i \v radu shora \v radou \v c\'iselnou, provedeme n\'asleduj\'ic\'i operace
+\item cht\v eli bychom se zbavit funkce $\tg\left(\frac{x}{n}\right)$ ve jmenovateli a z\'arove\v n odhadnout funk\v cn\'i \v radu shora \v radou \v c\'iselnou, provedeme n\'asleduj\'ic\'i operace (pro $x\in\left(0;\frac{\pi}{3}\right)$ a $n \in \N$ je $\frac{x}{n}\in\left(0;\frac{\pi}{2}\right)$, nerovnost proto m\r{u}\v zeme pou\v z\'it)
 \begin{equation*}
-    \vert f_n(x) \vert = \left| \frac{x}{n\tg(nx)} \cdot \frac{n}{n} \right| = \left| \frac{1}{n^2}\cdot \frac{nx}{\tg(nx)}  \right| \leq \left| \frac{1}{n^2}\cdot \underbrace{\frac{\tg(nx)}{\tg(nx)}}_{1}  \right| = \left| \frac{1}{n^2} \right|
+    \vert f_n(x) \vert = \left| \frac{x}{n^3\tg\left(\frac{x}{n}\right)} \right| = \left| \frac{1}{n^2}\cdot \frac{\frac{x}{n}}{\tg\left(\frac{x}{n}\right)}  \right| \leq \left| \frac{1}{n^2}\cdot \underbrace{\frac{\tg\left(\frac{x}{n}\right)}{\tg\left(\frac{x}{n}\right)}}_{1}  \right| = \left| \frac{1}{n^2} \right|
 \end{equation*}
 \item o \v rade $\sum_{n=1}^\infty \frac{1}{n^2}$ v\'ime, \v ze konverguje
-\item \v Rada na $\left(0;\frac{\pi}{3}\right)$ stejnom\v ern\v e nekonverguje: nerovnost $x<\tg(x)$ plat\'i jen pro $x\in\left(0;\frac{\pi}{2}\right)$, tak\v ze odhad $\frac{nx}{\tg(nx)}\leq 1$ je pou\v ziteln\'y jen pro $nx<\frac{\pi}{2}$. Pro $n\geq 4$ m\'a $f_n$ na intervalu p\'ol v bod\v e $x=\frac{\pi}{n}$, kde $\tg(nx)=0$, tak\v ze $\sup|f_n|=+\infty$ a \v z\'adn\'a majoranta neexistuje.
+\item Z W.K. tedy plyne, \v ze zadan\'a funk\v cn\'i \v rada na dan\'em intervalu stejnom\v ern\v e konverguje
 \begin{equation*}
-    \sum_{n=1}^\infty\frac{x}{n\tg(nx)} \stackrel{(0;\frac{\pi}{3})}{\equiv}
+    \sum_{n=1}^\infty\frac{x}{n^3\tg\left(\frac{x}{n}\right)} \stackrel{(0;\frac{\pi}{3})}{\equiv}
 \end{equation*}
 \end{itemize}
 
@@ -829,10 +829,10 @@ $$\int_{0}^{1}\sum_{n=1}^\infty (-1)^n\frac{x}{x^2+n^2} \,\text{d}x = \sum_{n=1}
     $$\left(\frac{x}{x^2 + n^2}\right)' = \frac{n^2 - x^2}{(x^2 + n^2)^2} = 0 \quad  \Leftrightarrow \quad  x = n$$
     \item op\v et lze ov\v e\v rit \v ze, nalezen\'y bod $x = n$ je opravdu maximum
     \item extr\'em je jist\v e maximum jeliko\v z $g_n(x)$ je od jist\'eho $x$ klesaj\'ic\'i  ($\lim_{x\rightarrow +\infty} \frac{x}{x^2+n^2} = 0$)
-    \item d\'ale pak
+    \item bod $x = n$ le\v z\'i pro $n \geq 2$ mimo $\langle 0; 1\rangle$, na tomto intervalu je $g_n(x)$ rostouc\'i, a proto
     $$\sup_{x \in \langle 0; 1\rangle}\left|\frac{x}{x^2+n^2}\right| = \frac{1}{1+n^2} \qquad (n \geq 2)$$
     \item pokra\v cujeme podle suprem\'aln\'iho krit\'eria
-    $$\lim_{n \rightarrow +\infty} \frac{1}{2n} = 0$$
+    $$\lim_{n \rightarrow +\infty} \frac{1}{1+n^2} = 0$$
     \v c\'im\v z je dok\'az\'ano $g_n(x) \stackrel{ \langle 0; 1\rangle }{\rightrightarrows} 0$
     \item tud\'i\v z jsou spln\v eny v\v sechny p\v redpoklady Dirichletova krit\'eria a t\'im je obh\'ajena stejnom\v ern\'a konvergence \v rady na po\v zadovan\'em intervalu
     \item jeliko\v z se tedy jedn\'a o stejnom\v erne konvergentn\'i \v radu spojit\'ych funkc\'i na $\langle 0; 1\rangle$ je mo\v zn\'e zam\v enit integr\'al a sumu, a proto rovnost ze zad\'an\'i plat\'i
@@ -989,7 +989,7 @@ $$\sum_{n=1}^\infty \frac{4^{n+\sqrt{n}}}{\sqrt{n^2 + 1}}x^{2n}$$\\
 \reseni
 \begin{itemize}
     \item polom\v er konvergence op\v et napo\v c\'it\'ame pomoc\'i odmocninov\'eho krit\'eria
-    $$\lim_{n \rightarrow \infty}\sqrt[n]{\frac{4^{n+\sqrt{n}}}{\sqrt{n^2 + 1}}} = 4\lim_{n \rightarrow \infty}\sqrt[n]{\frac{4^{\sqrt{n}}}{n^2 + 1}} = 4 \cdot 1 = 4 \qquad \implies \qquad R = \frac{1}{4} $$
+    $$\lim_{n \rightarrow \infty}\sqrt[n]{\frac{4^{n+\sqrt{n}}}{\sqrt{n^2 + 1}}} = 4\lim_{n \rightarrow \infty}\sqrt[n]{\frac{4^{\sqrt{n}}}{\sqrt{n^2 + 1}}} = 4 \cdot 1 = 4 \qquad \implies \qquad R = \frac{1}{4} $$
     \item v tomto moment\v e je nutno uv\v edomit si, \v ze v zad\'an\'i je $x^{2n} = (x^2)^n$, polom\v er konvergence napo\v c\'itan\'y v\'y\v se se vztahuje k $x^n$ proto uprav\'ime
     $$t \coloneqq x^2, \qquad \lvert t\rvert < \frac{1}{4} \quad \implies \quad \lvert x\rvert < \frac{1}{2} \quad \implies \quad x \in \left(-\frac{1}{2}; \frac{1}{2}\right)$$
     \item n\'asledn\v e m\r{u}\v zeme \v r\'ict $\left(-\frac{1}{2}; \frac{1}{2}\right) \subset \mathcal{O}$
@@ -1499,7 +1499,7 @@ $$xy' = y - y^3.$$
 \subsection{Pozn\'amka}
 Pokud bychom v p\v rede\v sl\'em p\v r\'ikladu  zm\v enili Cauchyovu \'ulohu a hledali jsme \v re\v sen\'i proch\'azej\'ic\'i bodem $(0;0)$ museli bychom jako \v re\v sen\'i uv\'est trivi\'aln\'i \v re\v sen\'i $y(x) = 0$, kter\'e jsme zm\'inili v p\v rede\v sl\'e pozn\'amce. D\'ale pokud by Cauchyova \'uloha po\v zadovala \v re\v sen\'i proch\'azej\'ic\'i bodem $(x;y) = (1;-1)$ dostali bychom rovnici
 $$-1 = -\frac{1}{\sqrt{1 + C}}\text{,}$$
-ze kter\'e plyne $C = 0$, a \v re\v sen\'im dan\'e Cauchyovy \'ulohy je tedy konstantn\'i funkce $y(x) = -1$. Z\'apornou v\v etev je proto nutn\'e uv\'a\v zet spolu s kladnou -- p\r{u}vodn\'i z\'av\v er, \v ze rovnice \v re\v sen\'i nem\'a, plat\'i jen pro kladnou v\v etev.
+ze kter\'e plyne $C = 0$, a \v re\v sen\'im dan\'e Cauchyovy \'ulohy je tedy konstantn\'i funkce $y(x) = -1$. P\v ri odmoc\v nov\'an\'i je proto nutn\'e uv\'a\v zit kladnou i z\'apornou v\v etev.
 
 \subsection{P\v r\'iklad}
 Nalezn\v ete maxim\'aln\'i \v re\v sen\'i diferenci\'aln\'i rovnice
@@ -1528,7 +1528,7 @@ $$y' + xy = x\e^{x^2}\sqrt{y}.$$
        z(x) & = \frac{1}{5}\e^{x^2} + \frac{C}{\e^{\frac{x^2}{4}}}, \qquad C \in \R
     \end{align*}
     \item jeliko\v z $z = y^{\frac{1}{2}} \implies |y(x)| = z^2$
-    pro $C \geqslant -\frac15$ je $z(x) = \frac15\e^{x^2} + C\e^{-x^2/4} > 0$ na cel\'em $\R$, tedy $I = \R$. Pro $C < -\frac15$ je $z(0) = \frac15 + C < 0$ a na okol\'i nuly neplat\'i $\sqrt{y} = z$, tak\v ze maxim\'aln\'i $I$ je jen jedna ze slo\v zek mno\v ziny $\{x : z(x) > 0\}$
+    \item pro $C \geqslant -\frac15$ je $z(x) = \frac15\e^{x^2} + C\e^{-x^2/4} \geqslant 0$ na cel\'em $\R$, tedy $I = \R$. Pro $C < -\frac15$ je $z(0) = \frac15 + C < 0$ a na okol\'i nuly neplat\'i $\sqrt{y} = z$, tak\v ze vzorec $y = z^2$ d\'av\'a \v re\v sen\'i jen na jedn\'e ze slo\v zek mno\v ziny $\{x : z(x) > 0\}$
 \end{itemize}
 
 \subsection{P\v r\'iklad}
@@ -1661,13 +1661,13 @@ $$\sin(y)\cdot x^2 = y'x\e^x.$$
 
 \reseni
 \begin{itemize}
-    \item p\v red d\v elen\'im ov\v e\v rit konstantn\'i \v re\v sen\'i $y \equiv k\pi$, \v c\'im\v z dost\'av\'ame
+    \item konstantn\'i \v re\v sen\'i jsou $y \equiv k\pi$, $k \in \Z$. Pro ostatn\'i \v re\v sen\'i rovnici uprav\'ime vyd\v elen\'im v\'yrazem $\sin(y)$ a $x\e^x$, \v c\'im\v z dost\'av\'ame
     $$\frac{x}{\e^{x}} = y'\frac{1}{\sin(y)}$$
     \item n\'asledn\v e integrujeme a dost\'av\'ame
     $$\int \frac{x}{\e^{x}}\,\text{d}x = \int \frac{1}{\sin(y)}\,\text{d}y$$
     $$ \int \frac{1}{\sin(y)}\,\text{d}y = \int\frac{1}{\sin(y)}\cdot\frac{\sin(y)}{\sin(y)} \,\text{d}y = \int \frac{\sin(y)}{1-\cos^2(y)}\,\text{d}y = \left|{\begin{array}{cc} t  = \cos(y) \\
-    dt = -\sin(y) \end{array}}\right| = \int \frac{1}{t^2-1}\,\text{d}y = \frac{1}{2}\int\frac{1}{t-1} - \frac{1}{1+t} \,\text{d}t = $$\\
-    $$\frac{1}{2}\ln\left(\frac{t-1}{t+1}\right) = \frac{1}{2}\ln\left(\frac{\cos(y)-1}{\cos(y)+1}\right) $$\\
+    dt = -\sin(y) \end{array}}\right| = \int \frac{1}{t^2-1}\,\text{d}t = \frac{1}{2}\int\frac{1}{t-1} - \frac{1}{1+t} \,\text{d}t = $$\\
+    $$\frac{1}{2}\ln\left\lvert\frac{t-1}{t+1}\right\rvert = \frac{1}{2}\ln\left\lvert\frac{\cos(y)-1}{\cos(y)+1}\right\rvert $$\\
     $$\int x\e^{-x}\,\text{d}x = \left|{\begin{array}{cc} u  = x & u' = 1 \\ v' = \e^{-x} & v = -\e^{-x} \end{array}}\right| = -\e^{-x}\cdot x + \int \e^{-x} \,\text{d}x = -\e^{-x}\cdot(x+1) $$
     \item \v re\v sen\'i rovnice dost\'av\'ame ve tvaru
     $$ \frac{1}{2}\ln\left\lvert\frac{\cos(y)-1}{\cos(y)+1}\right\rvert = -\frac{(x+1)}{\e^{x}} + C$$
@@ -2184,11 +2184,11 @@ kdy\v z v\'ite, \v ze $v(x) = \e^x$ je jedn\'im z \v re\v sen\'i t\'eto rovnice 
     \item te\v d ji\v z posledn\'i krok
     \begin{align*}
         y(x) &= z(x)\cdot \e^x = C\e^{2x} + D\e^x + 6\e^{2x}\left(x-1\right) \\
-        y(x) &= \left[ \e^{2x}, \e^{x} \right]_{\lambda} + 6\e^x \left(x-1\right)
+        y(x) &= \left[ \e^{2x}, \e^{x} \right]_{\lambda} + 6\e^{2x} \left(x-1\right)
     \end{align*}
     \item kde tedy vid\'ime, \v ze prostor $\Omega_0$ v\v sech \v re\v sen\'i rovnice je dvojdimenzion\'aln\'i a baz\'i je soubor $\left( \e^{2x}, \e^x\right)$
     \begin{equation*}
-        \Omega_q = \left[ \e^{2x}, \e^{x} \right]_{\lambda} + \underbrace{6\e^x \left(x-1\right)}_{\text{partikul\'arn\'i \v re\v sen\'i}}
+        \Omega_q = \left[ \e^{2x}, \e^{x} \right]_{\lambda} + \underbrace{6\e^{2x} \left(x-1\right)}_{\text{partikul\'arn\'i \v re\v sen\'i}}
     \end{equation*}
 \end{itemize}
 
@@ -2337,7 +2337,7 @@ jestli\v ze v\'ite, \v ze fundament\'aln\'im syst\'emem jsou funkce $\e^x \text{
 \subsection{P\v r\'iklad}
 Nalezn\v ete obecn\'e \v re\v sen\'i diferenci\'aln\'i rovnice
 \begin{equation*}
-    \cfrac{\ln x}{1+ \ln x}\, y'' - \cfrac{1}{x(1 + \ln x)}\,y' + \cfrac{1}{x^2\ln x}\,y = \cfrac{x(\ln x)^2}{1+ \ln x},
+    \cfrac{\ln x}{1+ \ln x}\, y'' + \cfrac{\ln x - 2}{x(1 + \ln x)}\,y' + \cfrac{2}{x^2\ln x\,(1+\ln x)}\,y = \cfrac{x(\ln x)^2}{1+ \ln x},
 \end{equation*}
 v\'ite-li, \v ze \v re\v sen\'im rovnice $\hat{L}y = 0$ je line\'arn\'i obal $\left[\ln x, (\ln x)^2\right]_{\lambda}$
 \\
@@ -2347,7 +2347,7 @@ v\'ite-li, \v ze \v re\v sen\'im rovnice $\hat{L}y = 0$ je line\'arn\'i obal $\l
     \item ze zad\'an\'i v\'ime, \v ze $FS = \left\{\ln x, (\ln x)^2\right\}$
     \item nesm\'ime zapomenout osamostatnit $y''$ a proto rovnici vyn\'asob\'ime faktorem:\,$\cfrac{1+\ln x}{\ln x}$
     \begin{equation*}
-        y'' - \cfrac{1}{x\ln x\,}y' + \cfrac{1+\ln x}{x^2(\ln x)^2}\,y = x\ln x
+        y'' + \cfrac{\ln x - 2}{x\ln x}\,y' + \cfrac{2}{x^2(\ln x)^2}\,y = x\ln x
     \end{equation*}
     \item te\v d postupujeme stejn\v e jako v minul\'em p\v r\'iklad\v e
     \item vypo\v cteme wronski\'an
@@ -2370,14 +2370,14 @@ v\'ite-li, \v ze \v re\v sen\'im rovnice $\hat{L}y = 0$ je line\'arn\'i obal $\l
     \end{equation*}
     \item dosad\'ime-li za $F_1(x)$ a $F_2(x)$ dost\'av\'ame fin\'aln\'i \v re\v sen\'i
     \begin{equation*}
-        y(x) = C\ln x + D(\ln x)^2 + \frac{2}{9}x^3\ln x - \frac{x^3}{3}(\ln x)^2, \quad I = (0,\e^{-1})\cup(\e^{-1},1)\cup(1,\infty)
+        y(x) = C\ln x + D(\ln x)^2 + \frac{x^3}{9}\ln x, \quad I = (0,\e^{-1})\cup(\e^{-1},1)\cup(1,\infty)
     \end{equation*}
 \end{itemize}
 
 \subsection{P\v r\'iklad}
 Fundament\'aln\'im syst\'emem rovnice
 \begin{equation*}
-    \sin x\, y'' + 2\sin x(\tg x - 1)\, y' + \cfrac{2}{\cos x}\, y = \sin^3x
+    \sin x\, y'' + 2\sin x\cotg(2x)\, y' - \cfrac{1}{\sin x\cos^2 x}\, y = \sin^3x
 \end{equation*}
 jsou funkce $\left\{ \tg x, \cotg x\right\}$. Najd\v ete jej\'i obecn\'e \v re\v sen\'i.
 \\
@@ -2388,7 +2388,7 @@ jsou funkce $\left\{ \tg x, \cotg x\right\}$. Najd\v ete jej\'i obecn\'e \v re\v
     \item ze zad\'an\'i $FS =\left\{ \tg x, \cotg x\right\} $
     \item nesm\'ime zapomenout osamostatnit $y''$ a proto rovnici vyn\'asob\'ime faktorem:\, $\cfrac{1}{\sin x}$
     \begin{equation*}
-        y'' + 2(\tg x- 1)\,y' + \cfrac{2}{\sin x \cos x}\,y = \sin^2 x
+        y'' + 2\cotg(2x)\,y' - \cfrac{1}{\sin^2 x \cos^2 x}\,y = \sin^2 x
     \end{equation*}
     \item vypo\v cteme wronski\'an
     \begin{equation*}
@@ -3043,9 +3043,9 @@ kde $y(1) = 0$, $y'(1) = 5$ a $y''(1) = 8$.
 
 \item po dosazen\'i p\v rede\v sl\'ych vztah\r{u} z pozn\'amky z\'isk\'ame
 $$x^3 \left(\frac{1}{x^3} \dot{\Ddot{y}} - \frac{3}{x^3}\Ddot{y}
-+ \frac{2}{x^3} \dot{y}\right) + 3x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) + 12x \left(\dot{y} \frac{1}{x} \right)
++ \frac{2}{x^3} \dot{y}\right) - 3x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) + 6x \left(\dot{y} \frac{1}{x} \right)
 - 6y = 0$$
-$$\dot{\Ddot{y}} - 3 \Ddot{y} + 2 \dot{y} - 3\Ddot{y} - 3\dot{y} + 12\dot{y} - 6y = 0$$
+$$\dot{\Ddot{y}} - 3 \Ddot{y} + 2 \dot{y} - 3\Ddot{y} + 3\dot{y} + 6\dot{y} - 6y = 0$$
 
 $$\dot{\Ddot{y}} - 6\Ddot{y} + 11\dot{y} - 6y = 0$$
 
@@ -3078,8 +3078,8 @@ $$y(x) = -x^3 + 7x^2 - 6x$$
 
 \subsection{P\v r\'iklad}
 Nalezn\v ete obecn\'e \v re\v sen\'i diferenci\'aln\'i rovnice
-$$x^3 y'''+ 5x^2 y''- 2xy' + 6y = 98x^{-1},$$
-s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 0$, $y'(1) = -15$ a $y''(1) = 25$
+$$x^3 y'''- 3x^2 y''- 6xy' + 6y = 98x^{-1},$$
+s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 0$, $y'(1) = 5$ a $y''(1) = 51$
 \\
 
 \reseni
@@ -3090,24 +3090,24 @@ s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 0$, $y'(1) = -15$ a $y''(1) = 25$
 
 \item po dosazen\'i p\v rede\v sl\'ych vztah\r{u} z pozn\'amky z\'isk\'ame
 $$x^3 \left(\frac{1}{x^3} \dot{\Ddot{y}} - \frac{3}{x^3}\Ddot{y}
-+ \frac{2}{x^3} \dot{y}\right) + 5x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) - 2x \left(\dot{y} \frac{1}{x} \right)
++ \frac{2}{x^3} \dot{y}\right) - 3x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) - 6x \left(\dot{y} \frac{1}{x} \right)
 + 6y = 98\e^{-t}$$
-$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} + 5\Ddot{y} - 5\dot{y} - 2\dot{y} + 6y = 98\e^{-t}$$
-$$\dot{\Ddot{y}} + 2\Ddot{y} - 5\dot{y} + 6y = 98\e^{-t}$$
+$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} - 3\Ddot{y} + 3\dot{y} - 6\dot{y} + 6y = 98\e^{-t}$$
+$$\dot{\Ddot{y}} - 6\Ddot{y} - \dot{y} + 6y = 98\e^{-t}$$
 
 \item nyn\'i je t\v reba naj\'it ko\v reny charakterisktick\'eho polynomu t\'eto rovnice, tedy
 
-$$l(\lam) = \lam^3 - 2\lam^2 - 5\lam + 6 = 0$$
+$$l(\lam) = \lam^3 - 6\lam^2 - \lam + 6 = 0$$
 
 \item vid\'ime, \v ze ko\v renem je \v cislo $1$, tedy $\lam_1 = 1$ d\'ale vyd\v el\'ime $(\lam - 1)$ a z\'isk\'ame
 
-$$\lam^2 - \lam - 6 = 0$$
-\item vid\'ime, \v ze ko\v renem je $\lam_2 = -2$ a tedy znovu pod\v el\'ime $(\lam + 2)$ a z\'isk\'ame snadno t\v ret\'i ko\v ren $\lam_3 = 3$
+$$\lam^2 - 5\lam - 6 = 0$$
+\item vid\'ime, \v ze ko\v renem je $\lam_2 = -1$ a tedy znovu pod\v el\'ime $(\lam + 1)$ a z\'isk\'ame snadno t\v ret\'i ko\v ren $\lam_3 = 6$
 
-\item fundament\'aln\'im syst\'emem rovnice s prom\v enou $t$ je tedy $F_{S_t} = \left\{\e^{t}, \e^{-2t}, \e^{3t}\right\}$
+\item fundament\'aln\'im syst\'emem rovnice s prom\v enou $t$ je tedy $F_{S_t} = \left\{\e^{t}, \e^{-t}, \e^{6t}\right\}$
 
 \item a tedy obecn\'e \v re\v sen\'i vypad\'a
-$$ y(t) = C_1 \e^{t} + C_2 \e^{-2t} + C_3 \e^{3t} + y_p(t)$$
+$$ y(t) = C_1 \e^{t} + C_2 \e^{-t} + C_3 \e^{6t} + y_p(t)$$
 
 \item nyn\'i budeme pot\v rebovat je\v st\v e naj\'it partikul\'arn\'i \v re\v sen\'i $y_p(t)$, kter\'e m\'a m\'it podle v\v ety ... tvar $y_p(t) = at\e^{-t}$
 
@@ -3118,36 +3118,36 @@ $$\Ddot{y_p} = -a \e^{-t} - a\e^{-t} + at\e^{-t} = a\e^{-t} \left(t-2 \right)$$
 $$\dot{\Ddot{y_p}} = a \e^{-t} + a \e^{-t} + a\e^{-t} - at\e^{-t} = a\e^{-t} \left(3-t \right)$$
 
 \item dosad\'ime
-$$a\e^{-t} \left(3-t \right) - 6a\e^{-t} \left(t-2 \right) -a\e^{-t} \left(1-t \right) + 6 at\e^{-t} = 16 \e^{-t}$$
-$$a \left(3-t \right) - 6a \left(t-2 \right) -a \left(1-t \right) + 6 at = 16$$
+$$a\e^{-t} \left(3-t \right) - 6a\e^{-t} \left(t-2 \right) -a\e^{-t} \left(1-t \right) + 6 at\e^{-t} = 98 \e^{-t}$$
+$$a \left(3-t \right) - 6a \left(t-2 \right) -a \left(1-t \right) + 6 at = 98$$
 $$3a - at - 6at + 12a -a + at + 6at = 98$$
 $$a\left(3 + 12 -1\right) = 98$$
 $$a = 7$$
 
 \item obecn\'e \v re\v sen\'i po z\'isk\'an\'i partikul\'arn\'iho
-$$ y(t) = C_1 \e^{t} + C_2 \e^{-2t} + C_3 \e^{3t} + 7t\e^{-t} $$
+$$ y(t) = C_1 \e^{t} + C_2 \e^{-t} + C_3 \e^{6t} + 7t\e^{-t} $$
 
 \item n\'avratem k prom\v enn\'e $x$ z\'isk\'ame
-$$ y(x) = C_1 x^2 + C_2 \frac{1}{x^2} + C_3 x^3 + 7 \frac{\ln{x}}{x}$$
+$$ y(x) = C_1 x + C_2 \frac{1}{x} + C_3 x^6 + 7 \frac{\ln{x}}{x}$$
 
-\item z p\v redpoklad\r{u} $y(1) = 0$, $y'(1) = -15$ a $y''(1) = 25$ z\'isk\'ame 3 jednoduch\'e rovnice
+\item z p\v redpoklad\r{u} $y(1) = 0$, $y'(1) = 5$ a $y''(1) = 51$ z\'isk\'ame 3 jednoduch\'e rovnice
 $$y(1) = 0 = C_1 + C_2 + C_3$$
-$$y'(x) = 2x C_1 - 2C_2 \frac{1}{x^3} + 3x^2 C_3 + 7 \frac{\frac{1}{x} \cdot x - 1 \cdot \ln{x}}{x^2}$$
-$$y'(1) = -15 = 2C_1 - 2 C_2 + 3 C_3 + 7$$
-$$y''(x) = 2 C_1 + 6 C_2 \frac{1}{x^4} + 6x C_3 + 7 \frac{\left( 0 - \frac{1}{x}\right) x^2 - \left(1 - \ln{x}\right)2x}{x^4}$$
-$$y''(1) = 25 = 2 C_1 + 6 C_2 + 6 C_3 - 21$$
+$$y'(x) = C_1 - C_2 \frac{1}{x^2} + 6x^5 C_3 + 7 \frac{\frac{1}{x} \cdot x - 1 \cdot \ln{x}}{x^2}$$
+$$y'(1) = 5 = C_1 - C_2 + 6 C_3 + 7$$
+$$y''(x) = 2 C_2 \frac{1}{x^3} + 30x^4 C_3 + 7 \frac{\left( 0 - \frac{1}{x}\right) x^2 - \left(1 - \ln{x}\right)2x}{x^4}$$
+$$y''(1) = 51 = 2 C_2 + 30 C_3 - 21$$
 
 \item jejich vy\v re\v sen\'im z\'isk\'av\'ame, \v ze $C_1 = -8$, $C_2 = 6$ a $C_3 = 2$
 
 \item tedy celkov\'e obecn\'e \v re\v sen\'i je
 
-$$y(x) =  -8 x^2 + 6 \frac{1}{x^2} + 2x^3 + 7\frac{\ln{x}}{x}$$
+$$y(x) =  -8 x + 6 \frac{1}{x} + 2x^6 + 7\frac{\ln{x}}{x}$$
 
 \end{itemize}
 
 \subsection{P\v r\'iklad}
 Nalezn\v ete obecn\'e \v re\v sen\'i diferenci\'aln\'i rovnice
-$$x^3 y'''- 3x^2 y''- 6xy' + y = 16x^{-1},$$
+$$x^3 y'''+ 2x^2 y''- xy' + y = 16x^{-1},$$
 s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 0$, $y'(1) = 15$ a $y''(1) = 1$\\
 \\
 \reseni
@@ -3158,9 +3158,9 @@ s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 0$, $y'(1) = 15$ a $y''(1) = 1$\\
 
 \item po dosazen\'i p\v rede\v sl\'ych vztah\r{u} z pozn\'amky z\'isk\'ame
 $$x^3 \left(\frac{1}{x^3} \dot{\Ddot{y}} - \frac{3}{x^3}\Ddot{y}
-+ \frac{2}{x^3} \dot{y}\right) - 3x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) - 6x \left(\dot{y} \frac{1}{x} \right)
++ \frac{2}{x^3} \dot{y}\right) + 2x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) - x \left(\dot{y} \frac{1}{x} \right)
 + y = 16\e^{-t}$$
-$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} - 3\Ddot{y} + 3\dot{y} - 6\dot{y} + y = 16\e^{-t}$$
+$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} + 2\Ddot{y} - 2\dot{y} - \dot{y} + y = 16\e^{-t}$$
 
 $$\dot{\Ddot{y}} - \Ddot{y} - \dot{y} + y = 16\e^{-t}$$
 
@@ -3171,13 +3171,12 @@ $$l(\lam) = \lam^3 - \lam^2 - \lam + 1 = 0$$
 \item vid\'ime, \v ze ko\v renem je \v cislo $1$, tedy $\lam_1 = 1$ d\'ale vyd\v el\'ime $(\lam - 1)$ a z\'isk\'ame
 
 $$\lam^2 - 1 = 0$$
-\item vid\'ime, \v ze dal\v s\'i ko\v reny jsou $\lam_2 = 1$, $\lam_3 = -1$, ale tak\'e komplexn\'i ko\v reny $\lam_4 = i$, $\lam_5 = -i$
+\item vid\'ime, \v ze dal\v s\'i ko\v reny jsou $\lam_2 = 1$ a $\lam_3 = -1$, ko\v ren $\lam = 1$ m\'a tedy n\'asobnost $2$
 
-\item fundament\'aln\'im syst\'emem rovnice s prom\v enou $t$ je tedy $FS_t = \left\{\e^{t}, t\e^{t}, \e^{-t},\e^{it},\e^{-it}\right\}$, co\v z lze d\'iky vlastnostem rozvoj\r{u} $\sin{x}$ a $ \cos{x}$ upravit jako
-$FS_t = \left\{\e^{t}, t\e^{t}, \e^{-t},\cos{t},\sin{t}\right\}$
+\item fundament\'aln\'im syst\'emem rovnice s prom\v enou $t$ je tedy $FS_t = \left\{\e^{t}, t\e^{t}, \e^{-t}\right\}$
 
 \item a tedy obecn\'e \v re\v sen\'i vypad\'a
-$$ y(t) = C_1 \e^{t} + C_2 t\e^{t} + C_3 \e^{-t} + C_4 \cos{t} + C_5 \sin{t} + y_p(t)$$
+$$ y(t) = C_1 \e^{t} + C_2 t\e^{t} + C_3 \e^{-t} + y_p(t)$$
 
 \item nyn\'i budeme pot\v rebovat je\v st\v e naj\'it partikul\'arn\'i \v re\v sen\'i $y_p(t)$, kter\'e m\'a m\'it podle v\v ety ... tvar $y_p(t) = at\e^{-t}$
 
@@ -3195,33 +3194,31 @@ $$a\left(3 + 2 -1\right) = 16$$
 $$a = 4$$
 
 \item obecn\'e \v re\v sen\'i po z\'isk\'an\'i partikul\'arn\'iho
-$$ y(t) = C_1 \e^{t} + C_2 t\e^{t} + C_3 \e^{-t} + + C_4 \cos{t} + C_5 \sin{t} + 4t\e^{-t} $$
+$$ y(t) = C_1 \e^{t} + C_2 t\e^{t} + C_3 \e^{-t} + 4t\e^{-t} $$
 
 \item n\'avratem k prom\v enn\'e $x$ z\'isk\'ame
-$$ y(x) = C_1 x + C_2 x\ln{x} + C_3 \frac{1}{x} + C_4 \cos{(\ln{x})} + C_5 \sin{(\ln{x})} + 4 \frac{\ln{x}}{x}$$
+$$ y(x) = C_1 x + C_2 x\ln{x} + C_3 \frac{1}{x} + 4 \frac{\ln{x}}{x}$$
 
 \item z p\v redpoklad\r{u} $y(1) = 0$, $y'(1) = 15$ a $y''(1) = 1$ z\'isk\'ame 3 jednoduch\'e rovnice
-$$y(1) = 0 = C_1 + C_3 + C_4$$
+$$y(1) = 0 = C_1 + C_3$$
 
-$$y'(x) = C_1 + C_2 \left(1 + \ln{x}\right) - C_3 \frac{1}{x^2} + C_4 \left( \frac{\cos{(\ln{x})}}{x} -\sin{(\ln{x})}\right) + C_5 \left(\cos{(\ln{x})} + \frac{\sin{(\ln{x})}}{x}\right)$$
-$$y'(1) = 15 = C_1 + C_2 - C_3 + C_4 + C_5$$
+$$y'(x) = C_1 + C_2 \left(1 + \ln{x}\right) - C_3 \frac{1}{x^2} + 4 \frac{1 - \ln{x}}{x^2}$$
+$$y'(1) = 15 = C_1 + C_2 - C_3 + 4$$
 
-$$y''(x) = C_2 \frac{1}{x} + 2 C_3 \frac{1}{x^3} + C_4
-\left( \frac{\frac{\sin{(\ln{x})}}{x} x - 1 \cos{(\ln{x})}}{x^2} -\cos{(\ln{x})} - \frac{\sin{(\ln{x})}}{x}\right) + $$
-$$+ C_5 \left(\frac{\frac{\cos{(\ln{x})}}{x} x - 1 \sin{(\ln{x})}}{x^2} -\sin{(\ln{x})} - \frac{\cos{(\ln{x})}}{x}\right)$$
-$$y''(1) = 1 = C_2 + 2 C_3 - 2C_4$$
+$$y''(x) = C_2 \frac{1}{x} + 2 C_3 \frac{1}{x^3} + 4 \frac{2\ln{x} - 3}{x^3}$$
+$$y''(1) = 1 = C_2 + 2 C_3 - 12$$
 
-\item jejich vy\v re\v sen\'im z\'isk\'av\'ame, \v ze $C_1 = 3$, $C_2 = 10$, $C_3 = 3$, $C_4 = 4$ a $C_5 = 1$
+\item jejich vy\v re\v sen\'im z\'isk\'av\'ame, \v ze $C_1 = -\frac{1}{2}$, $C_2 = 12$ a $C_3 = \frac{1}{2}$
 
 \item tedy celkov\'e obecn\'e \v re\v sen\'i je
 
-$$ y(x) = 3x + 10 x\ln{x} + \frac{3}{x} + 4 \cos{(\ln{x})} + \sin{(\ln{x})} + 4 \frac{\ln{x}}{x}$$
+$$ y(x) = -\frac{x}{2} + 12 x\ln{x} + \frac{1}{2x} + 4 \frac{\ln{x}}{x}$$
 
 \end{itemize}
 
 \subsection{P\v r\'iklad}
 Nalezn\v ete obecn\'e \v re\v sen\'i diferenci\'aln\'i rovnice
-$$x^3 y'''+ x^2 y''- 2xy' + 2y = 15x^3,$$
+$$x^3 y'''+ x^2 y''- 2xy' + 2y = 9x^2,$$
 s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 3$, $y'(1) = 5$ a $y''(1) = 13$.\\
 
 \reseni
@@ -3231,10 +3228,10 @@ s po\v c\'ate\v cn\'imi podm\'inkami $y(1) = 3$, $y'(1) = 5$ a $y''(1) = 13$.\\
 \item po dosazen\'i vztah\r{u} z pozn\'amky z\'isk\'ame
 $$x^3 \left(\frac{1}{x^3} \dot{\Ddot{y}} - \frac{3}{x^3}\Ddot{y}
 + \frac{2}{x^3} \dot{y}\right) + x^2 \left( \Ddot{y} \frac{1}{x^2} - \dot{y} \frac{1}{x^2} \right) - 2x \left(\dot{y} \frac{1}{x} \right)
-+ 2y = 15\e^{3t}$$
-$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} + \Ddot{y} - \dot{y} - 2\dot{y} + 2y = 15\e^{3t}$$
++ 2y = 9\e^{2t}$$
+$$\dot{\Ddot{y}} - 3\Ddot{y} + 2\dot{y} + \Ddot{y} - \dot{y} - 2\dot{y} + 2y = 9\e^{2t}$$
 
-$$\dot{\Ddot{y}} - 2\Ddot{y} - \dot{y} + 2y = 15\e^{3t}$$
+$$\dot{\Ddot{y}} - 2\Ddot{y} - \dot{y} + 2y = 9\e^{2t}$$
 
 \item hledejme ko\v reny charakteristick\'eho polynomu
 
@@ -3256,12 +3253,12 @@ $$ y(t) = C_1 \e^{t} + C_2 \e^{-t} + C_3 \e^{2t} + y_p(t)$$
 
 $$\dot{y_p} = 2a t\e^{2t} + a\e^{2t} = a\e^{2t} \left(2t + 1 \right)$$
 $$\Ddot{y_p} = 4a t\e^{2t} + 2a\e^{2t} + 2a\e^{2t} = 4a\e^{2t} \left(t+1 \right)$$
-$$\dot{\Ddot{y_p}} = 8a t\e^{2t} + 4a \e^{2t} + 8a\e^{2t} = at\e^{2t} \left(8t + 12 \right)$$
+$$\dot{\Ddot{y_p}} = 8a t\e^{2t} + 4a \e^{2t} + 8a\e^{2t} = a\e^{2t} \left(8t + 12 \right)$$
 
 \item dosad\'ime
-$$8at\e^{2t} + 12a\e^{2t} - 8a\e^{2t}t - 8a\e^{2t}  - a\e^{2t} - 2at\e^{2t} + 2 at\e^{2t} = 15 \e^{2t}$$
-$$a \left( 8t + 12 - 8t -8 - 2t + 1 + 2t \right) = 15$$
-$$a \left(12 -8 - 1 \right)= 15 \quad \implies \quad a = 5$$
+$$8at\e^{2t} + 12a\e^{2t} - 8a\e^{2t}t - 8a\e^{2t}  - a\e^{2t} - 2at\e^{2t} + 2 at\e^{2t} = 9 \e^{2t}$$
+$$a \left( 8t + 12 - 8t -8 - 2t - 1 + 2t \right) = 9$$
+$$a \left(12 -8 - 1 \right)= 9$$
 $$a = 3$$
 
 \item obecn\'e \v re\v sen\'i po z\'isk\'an\'i partikul\'arn\'iho
@@ -3365,25 +3362,24 @@ $$\lam^3 - 8 = 0$$
 
 \item v\'id\'ime, \v ze ko\v reny rovnice jsou $\lam_1 = 2$, $\lam_{2,3} = -1 \pm i\sqrt{3}$
 
-\item fundament\'aln\'im syst\'emem rovnice bude tedy $F_S = \left\{\e^{2x}, \e^{-2x}\right\}$
+\item fundament\'aln\'im syst\'emem rovnice bude tedy $F_S = \left\{\e^{2x}, \e^{-x}\cos(\sqrt{3}\,x), \e^{-x}\sin(\sqrt{3}\,x)\right\}$
 
-\item \v re\v sme op\v et koeficienty $C_k = ?$ $(k \in $ \^{2})
+\item \v re\v sme op\v et koeficienty $C_k = ?$ $(k \in $ \^{3})
 
-$$y(x) = C_1 \e^{2x} + C_2 \e^{-2x} $$
-$$y'(x) = 2C_1 \e^{2x} - 2C_2 \e^{-2x}$$
-$$y''(x) = 4C_1 \e^{2x} + 4C_2 \e^{-2x}$$
+$$y(x) = C_1 \e^{2x} + \e^{-x}\left(C_2 \cos(\sqrt{3}\,x) + C_3 \sin(\sqrt{3}\,x)\right)$$
+$$y'(x) = 2C_1 \e^{2x} + \e^{-x}\left((-C_2 + \sqrt{3}\,C_3) \cos(\sqrt{3}\,x) - (\sqrt{3}\,C_2 + C_3) \sin(\sqrt{3}\,x)\right)$$
+$$y''(x) = 4C_1 \e^{2x} + \e^{-x}\left(-2(C_2 + \sqrt{3}\,C_3) \cos(\sqrt{3}\,x) + 2(\sqrt{3}\,C_2 - C_3) \sin(\sqrt{3}\,x)\right)$$
 
 \item dosad\'ime vypo\v cten\'e po\v c\'ate\v cn\'i podm\'inky
 
-$$y(0) = \frac{1}{6} = C_1  + C_2$$
-$$y'(0) = 0 = C_1 - C_2$$
-$$y''(0) = 0 = 2C_1 - 2C_2$$
+$$y(0) = 1 = C_1  + C_2$$
+$$y'(0) = 0 = 2C_1 - C_2 + \sqrt{3}\,C_3$$
+$$y''(0) = 0 = 4C_1 - 2C_2 - 2\sqrt{3}\,C_3$$
 
-\item a z\'isk\'av\'ame $C_1 = \frac{1}{12}$ a $C_2 = \frac{1}{12}$
+\item a z\'isk\'av\'ame $C_1 = \frac{1}{3}$, $C_2 = \frac{2}{3}$ a $C_3 = 0$
 
 \item celkov\v e tedy dost\'av\'ame obecn\'e \v re\v sen\'i tvaru
 
-$$y(x) = \frac{1}{12} \e^{2x} + \frac{1}{12} \e^{-2x}$$
 $$y(x) = \frac{1}{3}\e^{2x} + \frac{2}{3}\e^{-x}\cos(\sqrt{3}\,x)$$
 \end{itemize}
 
@@ -3423,32 +3419,29 @@ $$\lam^2 + 1 = 0$$
 
 \item hledejme partikul\'arn\'i \v re\v sen\'i tvaru $y_p = (ax^2+bx)\sin{x} + (cx^2+dx)\cos{x}$
 
-$$y_p'(x) = (2ax - bx^2) \sin{x} + (ax^2 + 2bx) \cos{x} $$
-$$y_p''(x) = (4ax + 2bx^2) \sin{x} + (2ax^2 - 4bx) \cos{x} $$
+$$y_p'(x) = (2ax + b - cx^2 - dx) \sin{x} + (ax^2 + bx + 2cx + d) \cos{x} $$
+$$y_p''(x) = (2a - 2d - bx - 4cx - ax^2) \sin{x} + (2b + 2c + 4ax - dx - cx^2) \cos{x} $$
 
-\item nyn\'i vypo\v ct\v eme $a$, $b$
+\item po dosazen\'i do rovnice $y'' + y = x\sin{x} - \cos{x}$ porovn\'ame koeficienty
 
-$$4ax + a x^2 = x$$
-$$a x^2 + 4ax - x= 0$$
+$$(2a - 2d - 4cx) \sin{x} + (2b + 2c + 4ax) \cos{x} = x\sin{x} - \cos{x}$$
+$$-4c = 1, \qquad 2a - 2d = 0, \qquad 4a = 0, \qquad 2b + 2c = -1$$
 
-$$-4bx + b x^2= -1$$
-$$b x^2 - 4bx + 1= 0$$
+\item odtud $a = d = 0$ a $b = c = -\frac{1}{4}$
 
-\item kde $a = \frac{1}{4}$ a $b = 0$
-
-\item a d\'ale $y(x) = C_1 \cos{x} + C_2 \sin{x} + \frac{1}{4} x^2 \sin{x}$
+\item a d\'ale $y(x) = C_1 \cos{x} + C_2 \sin{x} - \frac{1}{4} x^2 \cos{x} - \frac{1}{4} x \sin{x}$
 
 \item \v re\v sme op\v et koeficienty
 
-$$y(x) = C_1 \cos{x} + C_2 \sin{x} + \frac{1}{4} x^2 \sin{x}$$
-$$y'(x) = - C_1 \sin{x} + C_2 \cos{x} + \frac{1}{2} x \sin{x} + \frac{1}{4} x^2 \cos{x}$$
+$$y(x) = C_1 \cos{x} + C_2 \sin{x} - \frac{1}{4} x^2 \cos{x} - \frac{1}{4} x \sin{x}$$
+$$y'(x) = - C_1 \sin{x} + C_2 \cos{x} + \frac{1}{4}\left(x^2 - 1\right) \sin{x} - \frac{3}{4} x \cos{x}$$
 
 \item dosad\'ime vypo\v cten\'e po\v c\'ate\v cn\'i podm\'inky
 
-$$y(0) = 1 = C_1  + C_2$$
+$$y(0) = 0 = C_1$$
 $$y'(0) = 0 = C_2$$
 
-\item a z\'isk\'av\'ame $C_1 = 1$ a $C_2 = 0$
+\item a z\'isk\'av\'ame $C_1 = 0$ a $C_2 = 0$
 
 \item celkov\v e tedy dost\'av\'ame obecn\'e \v re\v sen\'i tvaru
 
@@ -3571,7 +3564,7 @@ m\'a nejmen\v s\'i vzd\'alenost od funkce $g(x) = x^2$? A jak\'a je tato minim\'
     $$\rho^2 \left(x^2; a-3x\right) = ||x^2-a+3x||^2 = \la x^2-a+3x|x^2-a+3x\ra = \int^1_0 \left(x^2-a+3x\right)^2 \, \text{d}x = $$
     $$ = \int^1_0 \left(x^4+a^2+9x^2-2ax^2+6x^3-6ax\right) \, \text{d}x = \left[\frac{x^5}{5}+a^2x+9\frac{x^3}{3}-2a\frac{x^3}{3}+6\frac{x^4}{4}-6a\frac{x^2}{2}\right]^1_0 = $$
     $$= \frac{1}{5}+a^2+3-\frac{2}{3}a+\frac{3}{2}-3a = a^2-\frac{11}{3}a+\frac{47}{10}$$
-    \item v\'ysledek integr\'alu si ozna\v c\'ime jako funkci z\'avilou na $a$, tedy nap\v r\'iklad $\omega(a) = a^2-\frac{11}{3}+\frac{47}{10}$
+    \item v\'ysledek integr\'alu si ozna\v c\'ime jako funkci z\'avilou na $a$, tedy nap\v r\'iklad $\omega(a) = a^2-\frac{11}{3}a+\frac{47}{10}$
     \item minim\'aln\'i vzd\'alenost mezi zadan\'ymi funkcemi ur\v c\'ime tak, \v ze se pokus\'ime naj\'it minimum funkce $\omega(a)$ pomoc\'i metody hled\'an\'i extr\'em\r u
     $$\frac{\text{d}\omega}{\text{d}a} = 2a-\frac{11}{3} \overset{!}{=} 0$$
     \begin{align*}
@@ -3821,7 +3814,7 @@ $$J = \langle 0;2)\times \langle 0;3)$$
 \begin{itemize}
     \item p\v ri hled\'an\'i izolovan\'ych bod\r{u} pomoc\'i modifikovan\'e skokov\'e metriky pamatujeme, na tvar okol\'i odvozen\'y v p\v rede\v sl\'em p\v riklad\v e
     \item mno\v zinu $J$ proto 'proch\'az\'ime' vertik\'aln\'im okol\'im
-    \item mno\v zina $J$ v t\'eto metrice \v z\'adn\'e izolovan\'e body nem\'a: pro ka\v zd\'e $x_0 \in \la 0;2)$ le\v z\'i cel\'y svisl\'y \v rez $\{x_0\}\times\la 0;3)$ v $J$, tak\v ze v ka\v zd\'em redukovan\'em okol\'i le\v z\'i dal\v s\'i body z $J$. Bod $(0;3)$ nav\'ic do $J$ v\r{u}bec nepat\v r\'i -- tento bod spl\v nuje podm\'inku izolovanosti proto\v ze horn\'i hrana obd\'eln\'iku ze zad\'an\'i nele\v z\'i v mno\v zin\v e, a tud\'i\v z pro dostate\v cn\v e mal\'e $\delta$ plat\'i $$\U^*_\delta(0;3) \cap J = \emptyset$$
+    \item mno\v zina $J$ v t\'eto metrice \v z\'adn\'e izolovan\'e body nem\'a: pro ka\v zd\'e $x_0 \in \la 0;2)$ le\v z\'i cel\'y svisl\'y \v rez $\{x_0\}\times\la 0;3)$ v $J$, tak\v ze v ka\v zd\'em redukovan\'em okol\'i le\v z\'i dal\v s\'i body z $J$. Bod $(0;3)$ do $J$ v\r{u}bec nepat\v r\'i, proto\v ze horn\'i hrana obd\'eln\'iku ze zad\'an\'i v mno\v zin\v e nele\v z\'i.
     \item pro zaj\'imavost si m\r{u}\v ze student rozmyslet jak je to s mno\v zinou $\bd(J)$ p\v ri t\'eto metrice
 \end{itemize}
 
@@ -3899,13 +3892,13 @@ zad\'av\'a metriku na $C[a,b]$.
 \subsection{P\v r\'iklad}
 Zad\'av\'a zobrazen\'i
 $$\langle f(x)|g(x)\rangle\coloneqq\int_0^1 f(x)g(x)\,\text{d}x$$
-skal\'arn\'i sou\v cin na prostoru spojit\'ych funkc\'i na intervalu $(-1;1)$?\\
+skal\'arn\'i sou\v cin na prostoru spojit\'ych funkc\'i na intervalu $\langle -1;1\rangle$?\\
 
 \reseni
 \begin{itemize}
 \item skal\'arn\'i sou\v cin je podle definice pozitivn\v e definitn\'i hermitovsk\'a forma, je proto nutn\'e ov\v e\v rit hermitovskost (speci\'aln\v e na $\R$ symetrii), linearitu v prvn\'im argumentu a pozitivn\'i definitnost
 \item symetrie a linearita jsou trivi\'aln\'i, jeliko\v z vy\v set\v rovan\'ym zobrazen\'im je integr\'al ze sou\v cinu spojit\'ych funkc\'i
-\item axiom pozitivn\'i definitnosti v\v sak ztroskot\'a, jeliko\v z pro ka\v zdou spojitou funkci na $(-1; 1)$ pro n\'i\v z plat\'i, \v ze je na cel\'em intervalu $\langle 0; 1\rangle$ rovna 0 tak\'e plat\'i
+\item axiom pozitivn\'i definitnosti v\v sak ztroskot\'a, jeliko\v z pro ka\v zdou spojitou funkci na $\langle -1; 1\rangle$ pro n\'i\v z plat\'i, \v ze je na cel\'em intervalu $\langle 0; 1\rangle$ rovna 0 tak\'e plat\'i
 $$\langle f(x)|f(x)\rangle = 0$$
 \item axiom pozitivn\'i definitnosti v\v sak po\v zaduje aby tato vlastnost platila pouze pro $f(x) = 0$, pro koreknt\'i vyvr\'acen\'i definice n\'am zb\'yv\'a naj\'it funkci, kter\'a je spojit\'a na $\langle -1; 1\rangle$, nulov\'a na $\langle 0; 1\rangle$ a z\'arove\v n nenulov\'a na $\langle -1;0)$
 \item p\v r\'ikladem takov\'e funkce je $f(x) = x\Theta(-x)$, kter\'a je nenulov\'a na cel\'em intervalu $(-\infty;0)$, nulov\'a na $\R^+$ a spojit\'a ve v\v sech bodech
@@ -3993,10 +3986,10 @@ Zjist\v ete na jak\'ych p\v r\'imk\'ach je funkce $f(x)$ spoj\'it\'a v bod\v e $
 
 \subsection{P\v r\'iklad}
 Pro funkci $$ f(x,y) = \begin{cases}
-        \frac{x^3 y^2}{x^9 + \frac{3}{4}y^3} + \frac{x}{\sqrt[3]{y}}  & \text{ pro }  x \neq 0 \lor y \neq 0\\
-        0 & \text{ pro } x = 0 \land y = 0
+        \frac{x^3 y^2}{x^9 + \frac{3}{4}y^3} + \frac{x}{\sqrt[3]{y}}  & \text{ pro }  y \neq 0 \land x^9 + \frac{3}{4}y^3 \neq 0\\
+        0 & \text{ jinak}
     \end{cases} $$
-nalezn\v ete posloupnost $(a_n)_{n=1}^\infty$, kter\'a konverguje k nule a pro n\'i\v z je limitou funk\v cn\'ich hodnot $f(\vec{a_n})$ \v c\'islo $\frac{9}{14}$\\
+nalezn\v ete posloupnost $(a_n)_{n=1}^\infty$, kter\'a konverguje k nule a pro n\'i\v z je limitou funk\v cn\'ich hodnot $f(\vec{a_n})$ \v c\'islo $\frac{11}{7}$\\
 
 \reseni
 
@@ -4013,16 +4006,16 @@ nalezn\v ete posloupnost $(a_n)_{n=1}^\infty$, kter\'a konverguje k nule a pro n
 
     \item t\'im je spln\v eno i $\vec{a_n} \to \vec{0}$
 
-    \item a limita $\lim_{n \to \infty} g(\vec{a_n})$ je
+    \item a limita $\lim_{n \to \infty} f(\vec{a_n})$ je
 
-    $$\lim_{n \to \infty} g(\vec{a_n}) = \lim_{n \to \infty} \frac{1}{1 + \frac{3}{4} k^3} + \frac{1}{\sqrt[3]{k}} = \frac{1}{1 + \frac{3}{4} k^3} + \frac{1}{\sqrt[3]{k}}$$
+    $$\lim_{n \to \infty} f(\vec{a_n}) = \lim_{n \to \infty} \left(\frac{k^2}{1 + \frac{3}{4} k^3} + \frac{1}{\sqrt[3]{k}}\right) = \frac{k^2}{1 + \frac{3}{4} k^3} + \frac{1}{\sqrt[3]{k}}$$
 
     \item chceme podm\'inku, \v ze
-    $$\frac{k^2}{1+\frac34k^3}+\frac{1}{\sqrt[3]{k}} = \frac{9}{14}$$
+    $$\frac{k^2}{1+\frac34k^3}+\frac{1}{\sqrt[3]{k}} = \frac{11}{7}$$
 
-    \item a tud\'i\v z $$\frac{1}{4 + 3k^3} + \frac{1}{\sqrt[3]{k}} = \frac{8}{7}$$
+    \item a tud\'i\v z $$\frac{4k^2}{4 + 3k^3} + \frac{1}{\sqrt[3]{k}} = \frac{11}{7}$$
 
-    \item \v re\v sen\'im je proto $k = 1$
+    \item \v re\v sen\'im je proto nap\v r\'iklad $k = 1$, hledanou posloupnost\'i je tedy $\vec{a_n} = \left(\frac{1}{n}, \frac{1}{n^3}\right)$
 
 \end{itemize}
 
@@ -4049,7 +4042,7 @@ Vypo\v c\'itejte prvn\'i parci\'aln\'i derivace funkce $$f(\Vec{x})=\frac{\e^{x_
     $$\frac{\cd f}{\cd x_2} (\Vec{a}) = \lim_{h_2 \to 0}
     \frac{\frac{\e^{x_1 - 2(x_2 + h_2)}}{\sqrt{6x_1 + 4(x_2 + h_2)}} - \frac{\e^{x_1 - 2x_2}}{\sqrt{6x_1 + 4x_2}}}{h_2} \Bigg|_{\vec{a}} =
     \lim_{h_2 \to 0}
-    \frac{\frac{\e^{2 - (2 - h_2)}}{\sqrt{(12+4)+4h_2}} - \frac{\e^{2 - 2}}{\sqrt{12 + 4}}}{h_2} = $$
+    \frac{\frac{\e^{2 - 2(1 + h_2)}}{\sqrt{(12+4)+4h_2}} - \frac{\e^{2 - 2}}{\sqrt{12 + 4}}}{h_2} = $$
     $$\frac{\cd f}{\cd x_2}(\Vec{a}) = \lim_{h_2\to0}\frac{\frac{\e^{-2h_2}}{\sqrt{16+4h_2}}-\frac14}{h_2} = -\frac{17}{32}$$
 
     \item ob\v e limity existuj\'i a jsou vlastn\'i a tedy funkce $f(\Vec{x})$ m\'a v p\v r\'islu\v sn\'em bod\v e parci\'aln\'i derivace dle prom\v enn\'ych $x_1$ a $x_2$
@@ -4063,14 +4056,14 @@ Vypo\v c\'itejte prvn\'i parci\'aln\'i derivace funkce $$f(\Vec{x})=x^3 + 2y ,$$
 \begin{itemize}
     \item op\v et budeme postupovat dle stejn\'eho postupu, jako v minul\'em p\v r\'iklad\v e
 
-    $$\frac{\cd f}{\cd x} (\Vec{a}) = \lim_{h_1 \to 0} \frac{(x+h_1)^3 + 2y - x^3 - 2y}{h_1} \Bigg|_{\vec{a}} = \lim_{h_1 \to 0} \frac{(2+h_1)^3 + 4 - 2^3 - 4}{h_1} = $$
+    $$\frac{\cd f}{\cd x} (\Vec{a}) = \lim_{h_1 \to 0} \frac{(x+h_1)^3 + 2y - x^3 - 2y}{h_1} \Bigg|_{\vec{a}} = \lim_{h_1 \to 0} \frac{(2+h_1)^3 + 6 - 2^3 - 6}{h_1} = $$
     $$\lim_{h_1 \to 0} \frac{8+12h_1+6{h_1}^2+{h_1}^3 - 8}{h_1} =
     \lim_{h_1 \to 0} \frac{12h_1+6{h_1}^2+{h_1}^3}{h_1} = 12$$
 
     \item stejn\'ym zp\r{u}sobem i pro $\frac{\cd f}{\cd y} (\Vec{a})$ a to
 
     $$\frac{\cd f}{\cd y} (\Vec{a}) = \lim_{h_2 \to 0} \frac{x^3 + 2(y + h_2) - x^3 - 2y}{h_2} \Bigg|_{\vec{a}} = \lim_{h_2 \to 0} \frac{8+6+2h_2-8-6}{h_2} = $$
-    $$\lim_{h_2 \to 0} \frac{2+ 2h_2}{h_2} = 2$$
+    $$\lim_{h_2 \to 0} \frac{2h_2}{h_2} = 2$$
 
     \item druh\'a derivace podle prom\v enn\'e $y$ vypo\v c\'it\'ame n\'asleduj\'ic\'im zp\r{u}sobem
 
@@ -4113,33 +4106,31 @@ Vypo\v c\'itejte prvn\'i parci\'aln\'i derivace funkce $$f(\Vec{x})=x^2 + 2yx ,$
 
     $$\frac{\cd f}{\cd x} (a_1,a_2+k) = \lim_{h_1 \to 0} \frac{(x+h_1)^2 + 2y(x+h_1) - x^2 - 2yx}{h_1} \Bigg|_{(a_1,a_2+k)} = $$
 
-    $$\lim_{h_1 \to 0} \frac{(1+h_1)^2 + 2(2+k)(1+h_1) - 1 - 4}{h_1} =
-    \lim_{h_1 \to 0} \frac{1 + 2h_1 + {h_1}^2 + (4 + 2k)(1 + h_1) - 5}{h_1} = $$
-    $$\lim_{h_1 \to 0} \frac{2h_1 + {h_1}^2 + 4 + 4h_1 + 2k + 2kh_1 - 4}{h_1} =
+    $$\lim_{h_1 \to 0} \frac{(1+h_1)^2 + 2(2+k)(1+h_1) - 1 - 2(2+k)}{h_1} =
+    \lim_{h_1 \to 0} \frac{1 + 2h_1 + {h_1}^2 + (4 + 2k)(1 + h_1) - 5 - 2k}{h_1} = $$
+    $$\lim_{h_1 \to 0} \frac{2h_1 + {h_1}^2 + 4 + 4h_1 + 2k + 2kh_1 - 4 - 2k}{h_1} =
     \lim_{h_1\to0}\frac{6h_1+{h_1}^2+2kh_1}{h_1} = 6+2k$$
 
     \item pro $y$
 
     $$\frac{\cd f}{\cd y} (a_1+k,a_2) = \lim_{h_2 \to 0} \frac{x^2 + 2x(y+h_2) - x^2 - 2yx}{h_2} \Bigg|_{(a_1+k,a_2)} = $$
 
-    $$\lim_{h_2 \to 0} \frac{1 + 2(1+k)(2+h_2) - 1 - 4}{h_2} = \lim_{h_2 \to 0} \frac{(2 + 2k)(2+h_2) - 4}{h_2} =
-    \lim_{h_2 \to 0} \frac{4 + 2h_2 + 4k + 2kh_2 - 4}{h_2} =
-    $$
-    $$\lim_{h_2\to0}\frac{2h_2+2kh_2}{h_2} = 2+2k$$
+    $$\lim_{h_2 \to 0} \frac{(1+k)^2 + 2(1+k)(2+h_2) - (1+k)^2 - 4(1+k)}{h_2} = \lim_{h_2 \to 0} \frac{(2 + 2k)(2+h_2) - 4 - 4k}{h_2} = $$
+    $$\lim_{h_2 \to 0} \frac{4 + 2h_2 + 4k + 2kh_2 - 4 - 4k}{h_2} = \lim_{h_2\to0}\frac{2h_2+2kh_2}{h_2} = 2+2k$$
 
     \item pro ov\v e\v ren\'i si m\r{u}\v zeme zderivovat obecn\v e, jako v prvn\'im ro\v cn\'iku (ne podle definice) a dosadit do bodu $(a_1,a_2+k)$, resp. $(a_1+k,a_2)$
 
     \item nyn\'i pro $x$ a $y$
 
-    $$\frac{\cd f}{\cd x \cd y} (\Vec{a}) =  \lim_{k \to 0} \frac{\frac{\cd f}{\cd x} (a_1,a_2+k) - \frac{\cd f}{\cd x} (\vec{a})}{k} = \lim_{k \to 0} \frac{\lim_{h_1 \to 0} \frac{2k}{h_1} + 6 + 2k - 6}{k} = \lim_{k \to 0} \frac{2k + 6 - 6}{k} = 2$$
+    $$\frac{\cd^2 f}{\cd x \cd y} (\Vec{a}) =  \lim_{k \to 0} \frac{\frac{\cd f}{\cd x} (a_1,a_2+k) - \frac{\cd f}{\cd x} (\vec{a})}{k} = \lim_{k \to 0} \frac{6 + 2k - 6}{k} = \lim_{k \to 0} \frac{2k + 6 - 6}{k} = 2$$
 
     \item stejn\'ym zp\r{u}sobem pro $y$ a $x$
 
-    $$\frac{\cd f}{\cd y \cd x} (\Vec{a}) =  \lim_{k \to 0} \frac{\frac{\cd f}{\cd y} (a_1+k,a_2) - \frac{\cd f}{\cd y} (\vec{a})}{k} = \lim_{k \to 0} \frac{\lim_{h_2 \to 0} \frac{4k}{h_2} + 2 + 2k - 2}{k} = \lim_{k \to 0} \frac{2k + 2 - 2}{k} = 2$$
+    $$\frac{\cd^2 f}{\cd y \cd x} (\Vec{a}) =  \lim_{k \to 0} \frac{\frac{\cd f}{\cd y} (a_1+k,a_2) - \frac{\cd f}{\cd y} (\vec{a})}{k} = \lim_{k \to 0} \frac{2 + 2k - 2}{k} = \lim_{k \to 0} \frac{2k + 2 - 2}{k} = 2$$
 
     \item z\'av\v erem jsme vypo\v c\'italy sm\'i\v sen\'e parci\'aln\'i derivace podle prom\v enn\'ych $x$ a $y$, resp. $y$ a $x$ a nav\'ic vy\v slo, \v ze se rovnaj\'i, tedy
 
-    $$\frac{\cd f}{\cd x \cd y} (\Vec{a}) = 2 = \frac{\cd f}{\cd y \cd x} (\Vec{a})$$
+    $$\frac{\cd^2 f}{\cd x \cd y} (\Vec{a}) = 2 = \frac{\cd^2 f}{\cd y \cd x} (\Vec{a})$$
 
 \end{itemize}
 
@@ -4172,9 +4163,9 @@ Vypo\v c\'itejte sm\v erovou parci\'aln\'i derivaci funkce $$f(\Vec{x})= 3x^2 + 
 \begin{itemize}
     \item op\v et pou\v zijeme stejn\'y vzorec jako u minul\'eho p\v r\'ikladu a dostaneme
 
-    $$\frac{\cd f}{\cd \vec{s}} (\vec{a}) =\Bigg| \begin{array}{cc} \vec{a} + \Vec{s} + h = \\ (1+h,2+h,3+h) \end{array}  \Bigg| =  \frac{1}{\sqrt{1^2 + 1^2 + 1^2}} \lim_{h \to 0} \frac{3{(1+h)}^2 + (2+h)\e^{(3+h)} - 3 -2\e^3}{h} = $$
+    $$\frac{\cd f}{\cd \vec{s}} (\vec{a}) =\Bigg| \begin{array}{cc} \vec{a} + \Vec{s} \cdot h = \\ (1+h,2+h,3+h) \end{array}  \Bigg| =  \frac{1}{\sqrt{1^2 + 1^2 + 1^2}} \lim_{h \to 0} \frac{3{(1+h)}^2 + (2+h)\e^{(3+h)} - 3 -2\e^3}{h} = $$
     $$\frac{1}{\sqrt{3}} \lim_{h \to 0} \frac{3 + 6h + 3h^2 + 2\e^{(3+h)} + \e^{(3+h)} h - 3 -2\e^3}{h} = \frac{1}{\sqrt{3}} \lim_{h \to 0} \frac{h(6+ \e^{(3+h)}) + 3h^2 + 2\e^{(3+h)} -2\e^3}{h} = $$
-    $$\frac{1}{\sqrt{3}} \lim_{h \to 0} \frac{h(6+ \e^{(3+h)})+ 2\e^{(3+h)} -2\e^3}{h} = \frac{1}{\sqrt{3}} \lim_{h \to 0} \frac{2\e^{(3+h)} -2\e^3}{h} + 6 + \e^3 = $$
+    $$\frac{1}{\sqrt{3}} \lim_{h \to 0} \frac{h(6+ \e^{(3+h)})+ 2\e^{(3+h)} -2\e^3}{h} = \frac{1}{\sqrt{3}} \left(\lim_{h \to 0} \frac{2\e^{(3+h)} -2\e^3}{h} + 6 + \e^3\right) = $$
     $$\frac{1}{\sqrt{3}} \left(\lim_{h \to 0} \frac{2\e^{3+h} -2\e^3}{h} + 6 + \e^3\right) = \frac{1}{\sqrt{3}}\left(2\e^3 + 6 + \e^3\right) = \frac{6 + 3\e^3}{\sqrt{3}} = \sqrt{3}\left(2+\e^3\right)$$
 
     \item t\'im je tento p\v r\'iklad vy\v re\v sen
@@ -4200,8 +4191,8 @@ Vypo\v c\'itejte sm\v erovou parci\'aln\'i derivaci funkce $$f(\Vec{x})= 4y^2 + 
 
     \item nyn\'i dosa\v dme do definice
 
-    $$\frac{\cd f}{\cd \vec{s}} (\vec{a}) = \frac{1}{\sqrt{2^2 + 1^2 + 1^2}} \langle (\e,16,2 + \e^{-3}) | \left(2,1,1\right) \rangle = \frac{1}{\sqrt{6}}
-    2\e + 16 + 2 + \e^{-3} = \frac{2\e + \e^{-3} + 18}{\sqrt{6}}$$
+    $$\frac{\cd f}{\cd \vec{s}} (\vec{a}) = \frac{1}{\sqrt{2^2 + 1^2 + 1^2}} \langle (\e^{-2},16,2 - 3\e^{-2}) | \left(2,1,1\right) \rangle = \frac{1}{\sqrt{6}}
+    \left(2\e^{-2} + 16 + 2 - 3\e^{-2}\right) = \frac{18 - \e^{-2}}{\sqrt{6}}$$
 
     \item tud\'i\v z je daleko jednodu\v s\v s\'i po\v c\'itat sm\v erovou derivaci, pokud m\'a funkce tot\'aln\'i diferenci\'al
 
